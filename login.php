@@ -2,8 +2,8 @@
 session_start(); // start the session at the top
 
 // valid credentials
-$username_valid = "admin";
-$password_valid = "secret";
+$username_valid = "admin123";
+$password_valid = "secret123";
 
 // redirect if form not submitted properly
 if (!isset($_POST['username']) || !isset($_POST['password'])) {
@@ -40,6 +40,6 @@ if ($username === $username_valid && $password === $password_valid) {
     echo "</pre>";
 
 } else {
-    echo "Invalid username or password. <a href='web.html'>Back</a>";
+    echo "Invalidd username or password. <a href='web.html'>Back</a>";
 }
 ?>
